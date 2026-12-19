@@ -1,0 +1,8 @@
+SELECT * FROM TELECOM_UAE.MART.OPERATOR_TECHNOLOGY ORDER BY operator, technology;
+
+SELECT area_name, eand_towers, du_towers
+FROM TELECOM_UAE.MART.AREA_COMPARISON
+WHERE area_name <> 'Other / remote'
+ORDER BY eand_towers DESC;
+
+SELECT * FROM TELECOM_UAE.CLEAN.DATA_QUALITY_CHECKS; 
