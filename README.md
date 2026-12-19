@@ -30,8 +30,8 @@ OpenCelliD CSV (gzip) → Snowflake internal stage → RAW → CLEAN → MART
 3. e& is the only operator with reported **5G** towers in this dataset (96).
 4. [Finding from AREA_COMPARISON, e.g. the area where du's share is highest]
 
-![Technology by operator](images/technology_by_operator.png)
-![e& vs du by area](images/area_comparison.png)
+![Technology by operator](Images- Charts/technology_by_operator.png)
+![e& vs du by area](Images- Charts/area_comparison.png)
 
 ## Limitations
 
@@ -43,7 +43,7 @@ OpenCelliD CSV (gzip) → Snowflake internal stage → RAW → CLEAN → MART
 
 ## Data quality checks
 
-![Data quality checks](images/data_quality.png)
+![Data quality checks](Images- Charts/data_quality.png)
 
 ## Next steps
 
