@@ -20,8 +20,7 @@ OpenCelliD CSV (gzip) → Snowflake internal stage → RAW → CLEAN → MART
 - Deduplicated on the tower's natural key with `ROW_NUMBER()` + `QUALIFY`
 - Matched every tower to its nearest UAE area with `HAVERSINE` (row count verified: 25,620 in, 25,620 out)
 - Built 4 mart views and 5 automated PASS/FAIL data quality checks
-- Cost and access control: XS warehouse with 60-second auto-suspend, and a dedicated project role
-
+- Cost and access control: a Snowflake adaptive warehouse that sizes and suspends itself automatically, plus a dedicated project role
 ## Findings
 
 1. e& has **23,866** reported towers (93.2%) vs du's **1,746** (6.8%).
